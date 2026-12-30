@@ -231,6 +231,13 @@ export default defineConfig({
   server: {
     port: 5173,
     strictPort: true,
+    proxy: {
+      '/api/eventhub': {
+        target: 'https://eventshub.duckdns.org',
+        changeOrigin: true,
+        rewrite: (path) => path.replace(/^\/api\/eventhub/, '/api/v1'),
+      },
+    },
   },
   resolve: {
     alias: {
