@@ -7,7 +7,7 @@
 
 @layer base {
   html {
-    @apply scroll-smooth overflow-x-hidden antialiased;
+    @apply scroll-smooth overflow-x-clip antialiased;
   }
 
   body {
@@ -16,7 +16,7 @@
   }
 
   #app {
-    @apply relative min-h-screen overflow-x-hidden bg-[#0a0a0f];
+    @apply relative min-h-screen overflow-x-clip bg-white dark:bg-zinc-950;
   }
 
   ::selection {

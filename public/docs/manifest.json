@@ -1,133 +1,180 @@
 {
-  "version": 1,
-  "generated": "2026-05-04T10:11:29.180Z",
-  "sourceRoot": "/Users/lateo/Documents/dev/open_source/event_pipeline",
+  "version": 2,
+  "generated": "2026-06-21T17:35:00.000Z",
   "groups": [
     {
       "id": "tutorial",
       "title": "Getting Started",
       "sections": [
         {
-          "id": "tutorial-introduction",
+          "id": "chapter-1-introduction",
           "title": "Introduction",
-          "path": "markdown/tutorial--introduction.md"
+          "path": "markdown/1-introduction.md"
         },
         {
-          "id": "tutorial-pipeline",
-          "title": "Pipeline",
-          "path": "markdown/tutorial--pipeline.md"
+          "id": "chapter-2-installation",
+          "title": "Installation",
+          "path": "markdown/2-installation.md"
         },
         {
-          "id": "tutorial-scheduling",
-          "title": "Scheduling",
-          "path": "markdown/tutorial--scheduling.md"
-        },
-        {
-          "id": "tutorial-defining-events",
-          "title": "Defining Events",
-          "path": "markdown/tutorial--defining-events.md"
-        },
-        {
-          "id": "tutorial-signals",
-          "title": "Signals",
-          "path": "markdown/tutorial--signals.md"
-        },
-        {
-          "id": "tutorial-telemetry",
-          "title": "Telemetry",
-          "path": "markdown/tutorial--telemetry.md"
+          "id": "chapter-3-getting-started",
+          "title": "Getting Started",
+          "path": "markdown/3-getting-started.md"
         }
       ]
     },
     {
-      "id": "api",
-      "title": "API reference (Sphinx sources)",
+      "id": "core",
+      "title": "Core Engine",
       "sections": [
         {
-          "id": "api-backend",
-          "title": "Backend",
-          "path": "markdown/api--backend.md"
+          "id": "chapter-4-core-concepts",
+          "title": "Core Concepts",
+          "path": "markdown/4-core-concepts.md"
         },
         {
-          "id": "api-events",
-          "title": "Events",
-          "path": "markdown/api--events.md"
+          "id": "chapter-5-pointy-lang-the-workflow-dsl",
+          "title": "Pointy-Lang — The Workflow DSL",
+          "path": "markdown/5-pointy-lang-the-workflow-dsl.md"
         },
         {
-          "id": "api-executors",
-          "title": "Executors",
-          "path": "markdown/api--executors.md"
+          "id": "chapter-6-the-event-lifecycle",
+          "title": "The Event Lifecycle",
+          "path": "markdown/6-the-event-lifecycle.md"
         },
         {
-          "id": "api-fields",
-          "title": "Fields and Signals",
-          "path": "markdown/api--fields.md"
+          "id": "chapter-8-triggers",
+          "title": "Triggers",
+          "path": "markdown/8-triggers.md"
         },
         {
-          "id": "api-managers",
-          "title": "Managers",
-          "path": "markdown/api--managers.md"
+          "id": "chapter-10-the-result-layer",
+          "title": "The Result Layer",
+          "path": "markdown/10-the-result-layer.md"
         },
         {
-          "id": "api-metrics",
-          "title": "Metrics",
-          "path": "markdown/api--metrics.md"
-        },
-        {
-          "id": "api-mixins",
-          "title": "Mixins",
-          "path": "markdown/api--mixins.md"
-        },
-        {
-          "id": "api-parser",
-          "title": "Parser",
-          "path": "markdown/api--parser.md"
-        },
-        {
-          "id": "api-pipeline",
-          "title": "Pipeline",
-          "path": "markdown/api--pipeline.md"
-        },
-        {
-          "id": "api-result",
-          "title": "Results",
-          "path": "markdown/api--result.md"
-        },
-        {
-          "id": "api-scheduling",
-          "title": "Scheduling",
-          "path": "markdown/api--scheduling.md"
-        },
-        {
-          "id": "api-signals",
-          "title": "Signals",
-          "path": "markdown/api--signals.md"
-        },
-        {
-          "id": "api-telemetry",
-          "title": "Telemetry",
-          "path": "markdown/api--telemetry.md"
+          "id": "chapter-11-checkpointing-and-state-management",
+          "title": "Checkpointing and State Management",
+          "path": "markdown/11-checkpointing-and-state-management.md"
         }
       ]
     },
     {
-      "id": "examples",
-      "title": "Example tutorials",
+      "id": "advanced",
+      "title": "Advanced Features",
       "sections": [
         {
-          "id": "example-simple",
-          "title": "Simple",
-          "path": "markdown/example--simple.md"
+          "id": "chapter-7-human-in-the-loop",
+          "title": "Human-in-the-Loop (HITL)",
+          "path": "markdown/7-human-in-the-loop.md"
         },
         {
-          "id": "example-sentiment-analysis",
-          "title": "Sentiment analysis",
-          "path": "markdown/example--sentiment-analysis.md"
+          "id": "chapter-9-windowing-and-streaming",
+          "title": "Windowing and Streaming",
+          "path": "markdown/9-windowing-and-streaming.md"
         },
         {
-          "id": "example-user-posts-etl",
-          "title": "User posts ETL",
-          "path": "markdown/example--user-posts-etl.md"
+          "id": "chapter-12-the-command-channel",
+          "title": "The Command Channel",
+          "path": "markdown/12-the-command-channel.md"
+        },
+        {
+          "id": "chapter-13-persistence-layer",
+          "title": "Persistence Layer",
+          "path": "markdown/13-persistence-layer.md"
+        },
+        {
+          "id": "chapter-14-assets-and-data-lineage",
+          "title": "Assets and Data Lineage",
+          "path": "markdown/14-assets-and-data-lineage.md"
+        },
+        {
+          "id": "chapter-15-agentic-ai",
+          "title": "Agentic AI",
+          "path": "markdown/15-agentic-ai.md"
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "title": "Operations & Deployment",
+      "sections": [
+        {
+          "id": "chapter-16-distribution-and-remote-execution",
+          "title": "Distribution and Remote Execution",
+          "path": "markdown/16-distribution-and-remote-execution.md"
+        },
+        {
+          "id": "chapter-17-observability",
+          "title": "Observability",
+          "path": "markdown/17-observability.md"
+        },
+        {
+          "id": "chapter-18-governance",
+          "title": "Governance",
+          "path": "markdown/18-governance.md"
+        },
+        {
+          "id": "chapter-19-eventhub",
+          "title": "EventHub",
+          "path": "markdown/19-eventhub.md"
+        },
+        {
+          "id": "chapter-22-deployment",
+          "title": "Deployment",
+          "path": "markdown/22-deployment.md"
+        }
+      ]
+    },
+    {
+      "id": "ecosystem",
+      "title": "Ecosystem & Community",
+      "sections": [
+        {
+          "id": "chapter-23-migration-guides",
+          "title": "Migration Guides",
+          "path": "markdown/23-migration-guides.md"
+        },
+        {
+          "id": "chapter-24-architecture-deep-dive",
+          "title": "Architecture Deep Dive",
+          "path": "markdown/24-architecture-deep-dive.md"
+        },
+        {
+          "id": "chapter-25-troubleshooting-and-faq",
+          "title": "Troubleshooting and FAQ",
+          "path": "markdown/25-troubleshooting-and-faq.md"
+        },
+        {
+          "id": "chapter-26-contributing",
+          "title": "Contributing",
+          "path": "markdown/26-contributing.md"
+        }
+      ]
+    },
+    {
+      "id": "references",
+      "title": "References",
+      "sections": [
+        {
+          "id": "chapter-20-cli-reference",
+          "title": "CLI Reference",
+          "path": "markdown/20-cli-reference.md"
+        },
+        {
+          "id": "chapter-21-rest-api-reference",
+          "title": "REST API Reference",
+          "path": "markdown/21-rest-api-reference.md"
+        },
+        {
+          "id": "chapter-27-glossary",
+          "title": "Glossary",
+          "path": "markdown/27-glossary.md"
+        },
+        {
+          "id": "chapter-28-api-reference",
+          "title": "API Reference",
+          "path": "markdown/28-api-reference.md"
         }
       ]
     }

@@ -15,6 +15,13 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# EventHub live API proxy (avoids cross-origin restrictions in browser)
+[[redirects]]
+  from = "/api/eventhub/*"
+  to = "https://eventshub.duckdns.org/api/v1/:splat"
+  status = 200
+  force = true
+
 # Sub-app SPAs (must be before the site-wide fallback)
 [[redirects]]
   from = "/products/eventhub/*"
